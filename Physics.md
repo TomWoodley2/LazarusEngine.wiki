@@ -1,3 +1,24 @@
-Physics Documentation
+<u>Creating a Physics Element</u>
 
-<u>Creating a physics Element</u>
+To create an object with physics enabled, the level JSON file must be edited.The first item that must be set is the GameObject physics value.
+
+`{"name": "gnd", "model": "ground4.obj", "position": [0.0,0.0,0.0], "type":"static",`**_"physics" : 0_**},`
+
+This value represents the item within the Physics data set that this model will use. A value of **-1**  means that the object does not have physics properties.
+
+Currently, the type of object also has to be set to certain properties to allow physics
+
+`{"name": "gnd", "model": "ground4.obj", "position": [0.0,0.0,0.0],`**_"type":"static"_**`,"physics" : 0},`
+
+"type" = "static" -- A static physics component
+
+"type" = "collision" -- A dynamic physics component
+
+The physics data set currently consists of the following properties:
+* Mass - mass of the object
+* Velocity - Initial x, y and z velocity of the object
+* Bounce - the bounce coefficient of the object
+* Gravity - weather gravity has an effect on the object (1 = yes, 0 = no)
+* Locked - if the object is locked in positon (1 = yes, 0 = 0) NOT CURRENTLY IN USE
+
+`{"num": 0, "mass" : 1.0, "velocity" : [0.0,0.0,0.0], "bounce" : 1.0, "gravity" :0, "locked": 0},`
