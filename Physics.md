@@ -17,7 +17,7 @@ Currently, the type of object also has to be set to certain properties to allow 
 The physics data set currently consists of the following properties:
 * Mass - mass of the object
 * Velocity - Initial x, y and z velocity of the object
-* Bounce - the bounce coefficient of the object
+* Bounce - the bounce coefficient of the object (should be set between 1 and 0, 1 being a perfect bounce)
 * Gravity - weather gravity has an effect on the object (1 = yes, 0 = no)
 * Locked - if the object is locked in positon (1 = yes, 0 = 0) NOT CURRENTLY IN USE
 
