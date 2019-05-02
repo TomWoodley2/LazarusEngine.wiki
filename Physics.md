@@ -2,7 +2,7 @@
 
 To create an object with physics enabled, the level JSON file must be edited.The first item that must be set is the GameObject physics value.
 
-`{"name": "gnd", "model": "ground4.obj", "position": [0.0,0.0,0.0], "type":"static",`**_"physics" : 0_**},`
+`{"name": "gnd", "model": "ground4.obj", "position": [0.0,0.0,0.0], "type":"static",`**_"physics" : 0_**`},`
 
 This value represents the item within the Physics data set that this model will use. A value of **-1**  means that the object does not have physics properties.
 
