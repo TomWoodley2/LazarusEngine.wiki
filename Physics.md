@@ -14,6 +14,12 @@ Currently, the type of object also has to be set to certain properties to allow 
 
 "type" = "collision" -- A dynamic physics component
 
+"type" = "trigger" -- A static physics component used as a gameplay trigger
+
+"type" = "dynamic" -- An object with a rotational movement
+
+"type" = "player" -- The player character - must be set to the 2nd value in the array
+
 The physics data set currently consists of the following properties:
 * Mass - mass of the object
 * Velocity - Initial x, y and z velocity of the object
