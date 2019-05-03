@@ -21,7 +21,7 @@ Currently, the type of object also has to be set to certain properties to allow 
 "type" = "player" -- The player character - must be set to the 2nd value in the array
 
 The physics data set currently consists of the following properties:
-* Mass - mass of the object
+* Mass - mass of the object - response with varying mass currently not calculated perfectly
 * Velocity - Initial x, y and z velocity of the object
 * Bounce - the bounce coefficient of the object (should be set between 1 and 0, 1 being a perfect bounce)
 * Gravity - weather gravity has an effect on the object (1 = yes, 0 = no)
