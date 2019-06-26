@@ -1,4 +1,4 @@
-Setting Up the Nav Mesh
+# Setting Up the Nav Mesh
 
 To set up a navigation mesh all you need to do is include the wander.h file and instantiate it. From here add the Move() function to an update loop and RenderNav() to a Render loop.
 
